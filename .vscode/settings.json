@@ -1,0 +1,15 @@
+{
+  // Make Prettier the default formatter
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  // Use single quotes in Prettier
+  "prettier.singleQuote": true,
+  // Validate JS/TS files with ESLint
+  "eslint.validate": ["javascript", "javascriptreact", "typescript", "typescriptreact"],
+  // Make ESLint rules show as warnings instead of errors
+  "eslint.rules.customizations": [{ "rule": "*", "severity": "warn" }],
+  // Run ESLint on save and auto-fix problems when possible
+  "eslint.run": "onSave",
+  "editor.codeActionsOnSave": { "source.fixAll.eslint": true },
+  // Format files on save
+  "editor.formatOnSave": true
+}
